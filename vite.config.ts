@@ -10,5 +10,6 @@ export default defineConfig({
 			},
 		}),
 	],
-	base: '/PrisonCalculator',
+	base: '/',
+	// base: '/PrisonCalculator',
 })
